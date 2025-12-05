@@ -15,7 +15,6 @@ blog-frontend/.cache/
 blog-frontend/.DS_Store
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
