@@ -1,0 +1,37 @@
+# 后端
+blog-backend/target/
+blog-backend/.classpath
+blog-backend/.project
+blog-backend/.settings/
+blog-backend/*.iml
+blog-backend/.idea/
+blog-backend/node_modules/
+blog-backend/dist/
+
+# 前端
+blog-frontend/node_modules/
+blog-frontend/dist/
+blog-frontend/.cache/
+blog-frontend/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.log
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+/uploads/
+/tmp/
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
